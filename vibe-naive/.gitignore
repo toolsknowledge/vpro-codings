@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets and local config
+.env
+
+# Local vector database and uploads
+backend/chroma_db/*
+!backend/chroma_db/.gitkeep
+
+# Node
+node_modules/
+dist/
+
+# macOS
+.DS_Store

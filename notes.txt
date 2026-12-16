@@ -1,0 +1,73 @@
+Notes:
+    1) what is LLM & RAG
+
+    2) Types of RAGS
+            10 RAGS
+
+    3) Frameworks:
+                LangChain
+                LangGraph
+                LangSmith / CrewAI
+    
+    4) MCP (Model Context Protocol)
+
+    5) Security Guardrails
+
+    6) RAG Evaluation
+
+    7) Single Agent Development
+
+    8) Multi Agent Development
+
+    9) Bed Rock Services
+
+    10) AWS Deployment
+
+    11) Azure Deployment
+
+    12) GCP Deployment (Optional)
+
+    13) postgress & pgvector
+
+
+    LLM
+    ***
+        LLM Stands for Large Language Model
+        LLM'S Trained with Huge Amount of Data
+        LLM'S able to predict the Results
+        LLM'S are able to generate
+            1) Text
+            2) Images
+            3) Audio
+            4) Video
+            5) Code
+        LLMS are availvle im market
+            1) OpenAI
+            2) Antropic
+            3) Gemini
+            4) Llama
+            --
+            --
+            --
+        we can use above LLMS with the API Key
+
+RAG
+***
+    RAG Stands for Retrival Augumented Generation
+    adding additional knowledge base to LLM'S called as RAG
+    knowledge bases
+    ***************
+    pdf
+    word
+    website
+    databases
+    Video
+    Audio
+    tables
+    --
+    --
+    --
+
+NAIVE RAG
+*********
+    NAIVE RAG is the Basic RAG Application

@@ -1,0 +1,12 @@
+i want to develop naive-rag application
+frontend: reactjs
+backend : fastapi
+vectordb : chromadb
+upload sample pdf file from your end
+code should be eazily understanding format
+never add any unnecessary snippets
+UI should be responsive and rich stylish
+build application unnder RAGS directory with below name
+vibe-naive
+
+give me master prompt to develop this application with claude code

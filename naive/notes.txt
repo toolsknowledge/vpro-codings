@@ -1,0 +1,87 @@
+1) download the required libraries
+
+        RAGS
+            naive
+                backend
+                    requirements.txt
+
+fastapi                             # develop api calls Ex. GET,POST,PUT,DELETE
+uvicorn                             # light weight http server, used to run api calls
+python-multipart                    # used to upload pdf files
+pypdf                               # read the data from pdf file
+openai                              # connect to openai llm
+python-dotenv                       # loads .env file
+faiss-cpu                           # connect to FAISS
+numpy                               # numerical calculations
+
+
+> cd naive
+> cd backend
+> python -m venv venv
+> source venv/bin/activate
+> python -m pip install -r requirements.txt
+
+
+2) create .env file
+            RAGS
+                naive
+                    backend
+                        .env
+            OPENAI_API_KEY=
+            OPENAI_EMBEDDING_MODEL=
+            OPENAI_CHAT_MODEL=
+
+3) create RAG Application
+            RAGS
+                naive
+                    backend
+                        main.py (naive-rag appln)
+
+
+4) run application
+        > python -m uvicorn main:app --reload
+        http://127.0.0.1:8000/docs
+
+
+5) install NodeJS
+
+        > node --version
+        > npm --version
+
+6) create frontend application
+    > cd naive
+    > npm create vite@latest
+        project name : frontend
+        framework : React
+        variant : JavaScript
+        Lint : OXLint
+        ---
+        ---
+        --- 
+
+7) integrate Backend application with React application
+        Ex.
+                /upload-pdf
+                /ask
+
+        naive   
+            frontend
+                src
+                    App.jsx
+                    App.css
+                    index.css
+                    assets
+                        logo.png
+
+8) terminal-1
+    > cd backend
+    > uvicorn main:app --reload
+
+    terminal-2
+    > cd frontend
+    > npm install
+    > npm run dev
+
+    browser
+    http://localhost:5173
+
