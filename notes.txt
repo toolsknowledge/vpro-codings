@@ -1,2 +1,0 @@
-reference url:
-https://github.com/toolsknowledge/linear-regression-appln.git

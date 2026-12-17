@@ -1,4 +1,273 @@
-venv
-__pycache__
-*.pyc
+
+# ==========================================
+# VPRO SKILLS - CLASSROOM CODING EXAMPLES
+# Universal Git Ignore
+# ==========================================
+
+# -------------------------
+# OS GENERATED FILES
+# -------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# -------------------------
+# IDE AND EDITORS
+# -------------------------
+.vscode/
+.idea/
+*.iml
+*.sublime-workspace
+*.sublime-project
+*.code-workspace
+
+# -------------------------
+# ENVIRONMENT VARIABLES
+# -------------------------
 .env
+.env.*
+!.env.example
+!.env.sample
+
+# -------------------------
+# PYTHON
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+virtualenv/
+
+# Python Build
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# Python Testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.pytype/
+.ruff_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# -------------------------
+# MACHINE LEARNING
+# -------------------------
+mlruns/
+wandb/
+runs/
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.keras
+*.joblib
+*.pkl
+*.pickle
+*.onnx
+*.safetensors
+
+# -------------------------
+# GEN AI / LLM / RAG
+# -------------------------
+chroma_db/
+chroma/
+chromadb/
+faiss_index/
+vector_store/
+vector_db/
+indexes/
+*.faiss
+
+# Local AI Models
+models/
+ollama_models/
+
+# LangChain / LangGraph
+langchain_cache/
+langgraph_checkpoint/
+langgraph_checkpoints/
+
+# -------------------------
+# NODE.JS / JAVASCRIPT
+# -------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Package Manager
+.npm/
+.pnpm-store/
+
+# -------------------------
+# REACT / VITE / NEXT.JS
+# -------------------------
+dist/
+build/
+.next/
+out/
+.nuxt/
+.svelte-kit/
+.vite/
+coverage/
+
+# -------------------------
+# ANGULAR / VUE
+# -------------------------
+.angular/
+.vue/
+
+# -------------------------
+# JAVA / MAVEN / GRADLE
+# -------------------------
+target/
+*.class
+*.jar
+*.war
+*.ear
+.gradle/
+gradle/
+build/
+
+# Spring Boot
+application-local.properties
+application-dev.properties
+application-prod.properties
+
+# -------------------------
+# .NET / C#
+# -------------------------
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+TestResults/
+packages/
+
+# -------------------------
+# DATABASES
+# -------------------------
+*.sqlite
+*.sqlite3
+*.db
+
+# Local Database Data
+data/
+database_data/
+mysql_data/
+postgres_data/
+mongodb_data/
+
+# -------------------------
+# DOCKER
+# -------------------------
+.docker/
+docker-data/
+
+# -------------------------
+# AWS / CLOUD
+# -------------------------
+.aws/
+terraform.tfstate
+terraform.tfstate.*
+.terraform/
+*.tfvars
+*.pem
+*.key
+
+# -------------------------
+# JENKINS / CI-CD
+# -------------------------
+jenkins_home/
+workspace/
+
+# -------------------------
+# LOG FILES
+# -------------------------
+logs/
+*.log
+npm-debug.log*
+error.log
+debug.log
+
+# -------------------------
+# TEMPORARY FILES
+# -------------------------
+tmp/
+temp/
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# -------------------------
+# GENERATED DOCUMENTS
+# -------------------------
+*.pdf
+*.docx
+*.xlsx
+*.pptx
+
+# -------------------------
+# UPLOADS / USER DATA
+# -------------------------
+uploads/
+user_uploads/
+
+# -------------------------
+# SECURITY
+# -------------------------
+secrets/
+credentials/
+config.local.*
+service-account*.json
+
+# -------------------------
+# STREAMLIT
+# -------------------------
+.streamlit/secrets.toml
+
+# -------------------------
+# FASTAPI
+# -------------------------
+.pytest_cache/
+
+# -------------------------
+# REACT ENV FILES
+# -------------------------
+.env.local
+.env.development.local
+.env.production.local
+
+# -------------------------
+# TYPESCRIPT
+# -------------------------
+*.tsbuildinfo
+
+# -------------------------
+# FINAL
+# -------------------------
