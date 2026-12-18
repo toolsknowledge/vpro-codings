@@ -11303,6 +11303,102 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 749.9400840792139,
+			"y": 871.531802816548,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:Gf98nkUYLj2RzrCYTBoiv",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 241.5815887451172,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "fde"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\trequirements.txt"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "powershell - cmd"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "create the file"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:RqS_xZXGIjinjHzuGRvOj",
+			"index": "a5xrf",
+			"typeName": "shape"
+		},
+		{
 			"x": 173.75758361816406,
 			"y": 100.50998210906982,
 			"rotation": 0,
@@ -17033,12 +17129,12 @@
 			"typeName": "shape"
 		},
 		{
-			"editingShapeId": "shape:B4580FibC6u_Z24SKrk8b",
+			"editingShapeId": "shape:Gf98nkUYLj2RzrCYTBoiv",
 			"croppingShapeId": null,
 			"selectedShapeIds": [
-				"shape:B4580FibC6u_Z24SKrk8b"
+				"shape:Gf98nkUYLj2RzrCYTBoiv"
 			],
-			"hoveredShapeId": "shape:B4580FibC6u_Z24SKrk8b",
+			"hoveredShapeId": "shape:Gf98nkUYLj2RzrCYTBoiv",
 			"erasingShapeIds": [],
 			"hintingShapeIds": [],
 			"focusedGroupId": null,
@@ -23977,9 +24073,9 @@
 			"typeName": "page"
 		},
 		{
-			"x": -470.85646258768094,
-			"y": -488.4722100461189,
-			"z": 1,
+			"x": -494.20320413569533,
+			"y": -713.8149713099448,
+			"z": 0.5927349939966634,
 			"meta": {},
 			"id": "camera:page:RqS_xZXGIjinjHzuGRvOj",
 			"typeName": "camera"
@@ -29647,8 +29743,8 @@
 			"screenBounds": {
 				"x": 0,
 				"y": 0,
-				"w": 775.4629516601562,
-				"h": 286.4583435058594
+				"w": 694.4443969726562,
+				"h": 455.5555419921875
 			},
 			"insets": [
 				false,
@@ -29663,7 +29759,7 @@
 			"isChatting": false,
 			"highlightedUserIds": [],
 			"isFocused": true,
-			"devicePixelRatio": 3.4560000896453857,
+			"devicePixelRatio": 2.880000114440918,
 			"isCoarsePointer": false,
 			"isHoveringCanvas": true,
 			"openMenus": [],
