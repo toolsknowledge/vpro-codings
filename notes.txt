@@ -1,3 +1,80 @@
+Introduction
+************
+1) Python is the high level functional programming language
+
+2) Python is the prerequisite to develop
+                ML (machine learning)
+                DL (Deep learning)
+                NLP (Natural Language Processing)
+                Gen AI (Generative AI)
+                Agentic AI Appln
+                Web Applications
+                Mobile Applications
+                Test Suits
+                --
+                --
+                --
+3) Python is the dynamically typed programming language
+
+4) Python supports OOPS
+        Inheritance
+        Polymorphism
+        Encapsulation
+        Abstraction
+
+5) we will save python files with the help of ".py" extension
+
+        Ex.
+                demo.py
+
+6) we will execute python code with the help of below tools
+
+                python / python3
+        > python demo.py
+                (or
+        > python3 demo.py
+
+7) IDE Stands for Integrated Development Environment
+        VSCode (visualstudio code) (microsoft) (Open source)
+        Google Colab
+        Jupiter Notebook
+        Jetbrains
+        Notepad++
+
+download the python
+        website : https://www.python.org/downloads/
+
+        > python --version
+                (or)
+        > python3 --version
+
+
+download and install VSCode
+        website : https://code.visualstudio.com/download
+
+
+enable AutoSave
+        1) Open the VSCode
+
+        2) File ---> AutoSave
+
+        The Code developed by developer, will save automatically
+
+install ClaudeCode plugin
+        extensions -- Claude Code for VS Code(search) -- install
+
+
+
+
+
+
+
+
+
+
+
+
+
 - python is the high level programming language
 - python is the prerequisite for
                 1) ML (Machine Learning)
