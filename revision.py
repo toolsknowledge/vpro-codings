@@ -1,106 +1,145 @@
-# Integer
-# whole number representing Integer
+# list
+# collection of "hetrogeneous" elements called as "list"
+# [] / list() constructor
+# mutable
+# supports both "positive" & "negative" indexes
+# Example - 21
+# list1 = [10,20,30,40,50]
+# print( list1[0] )
+# print( list1[-1] )
+# print( list1[::2] )
+# print( list1[::3] )
+# print( list1[::-1] )
+# print( list1[::-2] )
+# print( list1[::-3] )
+# print( list1[0:2] )
+# print( list1[3:] )
+# print( list1[-3:] )
 
-# Example - 10
-# num1 = 200
-# num2 = 100
-# add = num1 + num2
-# print(f"Addition : {add}")
-# sub
-# mul
-# div
-# square of a num1
-# cube of a num2
-
-# Example - 11
-# num1 = 2
-# res = num1 ** 3 
-# print(f"{num1} power 3: {res}")
-
-
-# Example - 12
-# float - fractional numbers called as float
-# x = 0.1
-# y = 0.2
-# z = x + y   # 0.30000000000000004
-# print(z)
+# Example - 22
+# list2 = [1,10,100,1000,10000]
+# list2[0] = 2
+# print(list2)            # [2, 10, 100, 1000, 10000]
 
 
-# bool
-# True & False (True - T Capital) (False - F Capital)
-# True - 1 & False - 0
-# bool is the child datatype of integer
-# Example - 13
-# flag = True
-# flag1 = False
-# res = "Agentic AI" if flag else "FDE"
-# print(res)
-
-# res1 = "Agentic AI" if flag1 else "FDE"
-# print(res1)
+# Example - 23
+# list3 = [10,50,20,40,30]
+# print( max(list3) )
+# print( min(list3) )
+# print( len(list3) )
+# print( sum(list3) )
+# print( sum(list3) / len(list3) )
+# x = sorted(list3)   # sorted() function called as "immutable" function
+# print(x)            # [10, 20, 30, 40, 50]
+# print(list3)        # [10, 50, 20, 40, 30]
 
 
-# Example -14
-# print(1 + True)
-# print(True + True)
-# print(True + 1 + False + True)
-# print(True / False) # 1/0 # ZeroDivisionError
-# print(False/True)   # 0
+# Example - 24
+# list4 = [1,5,2,4,3]
+# list4.sort()            # sort() function is the mutable function
+# print(list4)            # [1, 2, 3, 4, 5]
+
+"""
+    differences between sorted() and sort()
+        sorted()                    sort()
+    1) immutable                   mutable
+    2) global                      related to lists
+"""
+
+# tuple
+# collection of "hetrogeneous" elements called as "tuple"
+# () / tuple() constructor
+# immutable
+# supports both "positive" & "negative" indexes
+
+# Example - 25
+# t1 = (10,20,30,40,50)
+# print(t1[0])
+# Repeat all operation like Example-21
+
+# Example - 26
+# t2 = (10,20,30,40,50)
+# t2[0] = 100         # TypeError
 
 
-# Example - 15
-# type() is the predefined function, used to know the datatype
-# print( type("Hello") )      # <class 'str'>
-# print( type(100) )          # <class 'int'>
-# print( type(100.12345) )    # <class 'float'>
-# print( type(True) )         # <class 'bool'>
-# print( isinstance(1,int) )
-# print( isinstance(True,int) )
+# Example - 27
+# t3 = (10,50,20,40,30)
+# max(), min(), len(), sum(), avg, sorted()
 
-# Example - 16
-# sep="" is the tokenizer, used to separate the variables
-# sub1 = "gen ai"
-# sub2 = "agentic ai"
-# print(sub1,sub2,sep=" ➡ ")
-
-# Example - 17
-# end=" " is the tokenizer, used to display result side by side
-# x = 200
-# y = 100
-# print(x,end=" ")
-# print(y)
+# Example - 28
+# import sys
+# list1 = [10,20,30,40,50]
+# tuple1 = (10,20,30,40,50)
+# print(sys.getsizeof(list1))     # 104
+# print(sys.getsizeof(tuple1))    # 80
 
 
-# Example - 18
-# large number among two numbers
-# num1 = 200
-# num2 = 100
-# res = num1 if num1 > num2 else num2
-# print(res)
+"""
+    differences between list & tuple
+
+        list                            tuple
+    collection of hetrogeneous          ""
+    elements
+
+    [] / list() constructor             () / tuple() constructor
+
+    mutable                             immutable
+
+    supports both positive/             ""
+    negative indexes
+
+    ocupies more memory compared        ocupies less memory compared to lists
+    to tuple
+"""
+
+"""
+    dictionaries
+    ************
+        representing data in the form of a key & value pairs
+        {} / dict() constructor
+        keys are immutable
+        values are mutable
+"""
+# Example - 29
+# d1 = {
+#     "frontend" : "ReactJS",
+#     "backend" : "FastAPI",
+#     "database" : "MongoDB"
+# }
+# print( d1.keys() )
+# print( d1.values() )
+# print( d1.items() )
+# print( d1["frontend"] )
+# FastAPI
+# MongoDB
 
 
-# Example - 19
-# large number among three
-# num1 = 100
-# num2 = 200
-# num3 = 300
+# Set
+# Set never allows duplicates
+# Set never allows indexes
+# {} / set() constructor
+# unordered
+# Example - 30
+s1 = {1,1,2,3}
+print(s1)
 
-# res = num1 if (num1>num2) and (num1>num3) else num2 if (num2>num3) else num3
-# print(res)
+s2 = {1,True,1.0}
+print(s2)
 
-# Example - 20
-num = 12.34567
+s3 = {"VPro","VPro","vpro"}
+print(s3)
 
-print( type( float(f"{num:.1f}") ) )
+s4 = {}
+print(type(s4))     # <class 'dict'>
 
-# latest
-print(f"{num:.2f}")
-print(type( f"{num:.1f}" ))
+s5 = set()
+print(type(s5))     # <class 'set'>
 
-# another sol
-print( format(num,".2f") )
-print( type( format(num,".1f")) )
 
-str = "python"
-print( str[1:5:2] )   # yh
+# Example - 31
+# None
+# Empty / Blank Value
+emp = None
+print(emp)
+
 
