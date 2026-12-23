@@ -1,112 +1,106 @@
-"""
-    graphs
-    ******
-        matplotlib is the module/library, used to display the graphs
-        Ex.
-            LinePlot
-            Bar Chart
-            Pie Chart
-            Scatter Plot
-            Subplot
-            Box Plot
-            Histo Gram
-            ---
-            ---
-            ---
-        requirements.txt
-            matplotlib
-        pip install -r requirements.txt
-"""
-# # Example - 1
-# # Line Plot
-# import matplotlib.pyplot as plt
+# Integer
+# whole number representing Integer
 
-# # x-axis data
-# months = ["Jan","Feb","Mar","Apr","May","June"]
+# Example - 10
+# num1 = 200
+# num2 = 100
+# add = num1 + num2
+# print(f"Addition : {add}")
+# sub
+# mul
+# div
+# square of a num1
+# cube of a num2
 
-# # y-axis data
-# emp1 = [55,60,65,62,72,80]
-# emp2 = [60,65,62,72,80,85]
-
-# # reserve the space to plot graph
-# plt.figure(figsize=(10,5))
-
-# # draw the line plot
-# plt.plot(months,
-#          emp1,
-#          marker="o",
-#          linestyle="-",
-#          linewidth=2,
-#          label="emp1")
-# plt.plot(months,
-#          emp2,
-#          marker="x",
-#          linestyle=":",
-#          linewidth=3,
-#          color="red",
-#          label="emp2")
-
-# plt.xlabel("Months")
-# plt.ylabel("Sales")
-# plt.title("Line plot")
-# plt.xticks(rotation=45)
-# plt.ylim(0,100)
-# plt.grid()
-# plt.legend()
-# plt.annotate("emp1 highest sales",
-#              xy=("June",80),
-#              xytext=("May",90),
-#              arrowprops=dict(arrowstyle="->"))
-# plt.savefig("line_plot.png")
-
-# plt.show()
+# Example - 11
+# num1 = 2
+# res = num1 ** 3 
+# print(f"{num1} power 3: {res}")
 
 
-# # Example - 2
-# # Bar Chart
-# import matplotlib.pyplot as plt
-
-# # x-axis data
-# months = ["Jan","Feb","Mar","Apr","May","June"]
-
-# # y-axis data
-# sales = [120,150,180,140,200,230]
-# profit = [30,40,55,35,65,80]
-
-# plt.figure(figsize=(10,5))
-# bars = plt.bar(months,sales)
-# bars1 = plt.bar(months,profit)
-
-# for bar in bars:
-#     value = bar.get_height()
-#     plt.text(bar.get_x() + (bar.get_width()/2),value,str(value),ha="center",va="center")
-
-# for bar in bars1:
-#     value = bar.get_height()
-#     plt.text(bar.get_x() + (bar.get_width()/2),value,str(value),ha="center",va="center")
-
-# plt.xlabel("Months")
-# plt.ylabel("Sales & Profits")
-# plt.title("Months <> Sales & Profits")
-# plt.grid()
-# plt.xticks(rotation=45)
-# plt.savefig("bar_chart.png")
-# plt.show()
+# Example - 12
+# float - fractional numbers called as float
+# x = 0.1
+# y = 0.2
+# z = x + y   # 0.30000000000000004
+# print(z)
 
 
-# Example-3
-# Scatter Plot
-import matplotlib.pyplot as plt
-import pandas as pd
-data = pd.read_csv("scatter_ex.csv")
-# x - axis data
-hours = data["hours"]
-# y-axis data
-marks = data["marks"]
-plt.scatter(hours,marks,color="green",marker="x",s=180)
-plt.xlabel("Hours")
-plt.ylabel("Marks")
-plt.title("Hours <> Marks")
-plt.savefig("scatter.png")
-plt.show()
+# bool
+# True & False (True - T Capital) (False - F Capital)
+# True - 1 & False - 0
+# bool is the child datatype of integer
+# Example - 13
+# flag = True
+# flag1 = False
+# res = "Agentic AI" if flag else "FDE"
+# print(res)
+
+# res1 = "Agentic AI" if flag1 else "FDE"
+# print(res1)
+
+
+# Example -14
+# print(1 + True)
+# print(True + True)
+# print(True + 1 + False + True)
+# print(True / False) # 1/0 # ZeroDivisionError
+# print(False/True)   # 0
+
+
+# Example - 15
+# type() is the predefined function, used to know the datatype
+# print( type("Hello") )      # <class 'str'>
+# print( type(100) )          # <class 'int'>
+# print( type(100.12345) )    # <class 'float'>
+# print( type(True) )         # <class 'bool'>
+# print( isinstance(1,int) )
+# print( isinstance(True,int) )
+
+# Example - 16
+# sep="" is the tokenizer, used to separate the variables
+# sub1 = "gen ai"
+# sub2 = "agentic ai"
+# print(sub1,sub2,sep=" ➡ ")
+
+# Example - 17
+# end=" " is the tokenizer, used to display result side by side
+# x = 200
+# y = 100
+# print(x,end=" ")
+# print(y)
+
+
+# Example - 18
+# large number among two numbers
+# num1 = 200
+# num2 = 100
+# res = num1 if num1 > num2 else num2
+# print(res)
+
+
+# Example - 19
+# large number among three
+# num1 = 100
+# num2 = 200
+# num3 = 300
+
+# res = num1 if (num1>num2) and (num1>num3) else num2 if (num2>num3) else num3
+# print(res)
+
+# Example - 20
+num = 12.34567
+
+print( type( float(f"{num:.1f}") ) )
+
+# latest
+print(f"{num:.2f}")
+print(type( f"{num:.1f}" ))
+
+# another sol
+print( format(num,".2f") )
+print( type( format(num,".1f")) )
+
+str = "python"
+print( str[1:5:2] )   # yh
 
