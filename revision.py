@@ -1,158 +1,195 @@
-"""
-    functions
-    *********
-        business logic
-            (or)
-        set of "statements" called as "function"
-
-        "reuse" the business logic
-
-        1) function definition
-                "def" is the keyword, used to define the functions
-                "pass" is the keyword, used to define the empty function
-        2) function calling
-"""
-
-# Examle - 1
-# def greet():
-#     print("welcome to greet function !!!")
-
-# greet()
-# greet()
-# greet()
-# greet()
-# greet()
+# Example - 1
+# list1 = [10,20,30,40,50]
+# print( list1[0] )
+# print( list1[-3] )
+# print( list1[4] )
+# 20 - neg index
+# 30 - pos index
+# 40 - neg index
 
 
 # Example - 2
-# def addition():
-#     num1 = 200
-#     num2 = 100
-#     res = num1 + num2
-#     print(f"Addition : {res}")
-    
-# addition()
+# list1 = [10,20,30,40,50]
+# e1,e2,e3,e4,e5 = list1
+# print(e1,e2,e3,e4,e5,sep=" | ")
 
-# Subtraction
-# Multiplication
-# Division
-# Square of a num
-# Cube of a num
-# power of a number
 
 # Example - 3
-# def addition(num1,num2):
-#     res = num1 + num2
-#     print(f"Addition : {res}")
+# list1 = [10,20,30,40,50]
+# e1,*list2,e5 = list1
+# list2 - [20,30,40]
+# e2,e3,e4 = list2
+# e1,e2,e3,e4,e5 print
 
-# addition(200,100)
+# emps = ["e101","emp1",100000]
+# e_id, e_name, e_sal
+
 
 # Example - 4
-# def addition():
-#     num1 = 200
-#     num2 = 100
-#     res = num1 + num2
-#     return res
+# list1 = [10,20,30,40,50]
+# e1, *list2, e5 = list1
+# print(e1,e5)
 
-# x = addition()
-# print(f"Addition : {x}")
+# print(list2)    # [20,30,40]
+# e2, *list3 = list2
+# print(e2)
+
+# print(list3)    # [30,40]
+# e3, *list4 = list3
+# print(list4)        # [40]
+
+# e4 = list4
+# print(e4)
 
 
 # Example - 5
-# def addition(num1,num2):
-#     res = num1 + num2
-#     return res
+# list1 = [10,20,30,10,20,40,50]
+# print(list1.count(10))
+# 20
+# 30
+# 40
+# 50
 
-# x = addition(200,100)
-# print(f"Addition : {x}")
 
-# no parameters - no return type
-# no parameters - with return type
-# with parameters - no return type
-# with parameters - with return type
 # Example - 6
-# def login(username,password):
-#     if username == "vpro" and password == "vpro@123":
-#         return "Login Success !!!"
-#     else:
-#         return "Login Fail"
-
-# res = login("vpro","vpro@123")
-# print(res)
-
-# even / odd number
-# prime number / not
-
-# variable - length parameters/arguments
-# *
-# tuple
-# only one 
-# last
-
-# def test(*param1):
-#     print( sum(param1) )
-
-# test(10,20,30,40,50)
-# max()
+# list1 = [10,20,30,40,50]
+# print(max(list1))
 # min()
+# sum()
 # len()
-# average
+# average : sum() / len()
 
 
-# def test(*param1,*param2):
-# SyntaxError
+# Example - 7
+# list1 = [10]
 
-# def test(*param1,param2):
-#     pass
+# list1.append(30)
+# print(list1)        # [10, 30]
 
-# test(10,20)     # TypeError:
-    
-# param1 & param2 - normal / positional parameters
-# param3 - variable-length parameter / tuple parameter
-# def test(param1, param2, *param3):
-#     print( param1, param2, param3 )
+# list1.insert(1,20)
+# print(list1)        # [10, 20, 30]
 
-# test(10,20,30,40,50)
+# list2 = [40,50]
+# list1.extend(list2)
+# print(list1)        # [10, 20, 30, 40, 50]
+
+# list1.remove(10)
+# print(list1)        # [20, 30, 40, 50]
+
+# list1.pop()
+# print(list1)        # [20, 30, 40]
+
+# list1.clear()
+# print(list1)        # []
+
+# del list1
+# print(list1)
 
 
-# def test(**param1):
-#     print(param1)
 
-# test(name="std1",age=20,marks=90)
+# Example - 8
+# list1 = [10,20,30,40,50]
+# pop() - list
+# list1.pop(0)
+# print(list1)
+
+# list1.pop(3)
+# print(list1)
+
+# del - global keyword
+# del list1[0]
+# print(list1)
+
+# del list1[3]
+# print(list1)
 
 
-# def test(**param1, **param2):
-#     pass
-# # SyntaxError
+# Example - 9
+# list1 = [10,20,30]
+# list2 = [40,50]
+
+# list1.append(list2)
+# print(list1)    # [10,20,30, [40,50]]
+
+# list1.extend(list2)
+# print(list1)    # [10,20,30,40,50]
 
 
-# def test(**param1,param2,param3):
-#     pass
+# Example - 10
+# list1 = [10,20,30,40,50]
+# print(30 in list1)
+# print(300 not in list1)
+# print(50 not in list1)
 
-# param1,param2 - normal/positional
-# param3 - tuple(variable-length)
-# param4 - dict(keyword-length parameter)
-# def test(param1,param2,*param3,**param4):
-#     print(param1, param2, param3, param4)
 
-# test(10,20,30,40,50,name="std1",age=20,marks=90)
-# test()
-# test(10)
-# test(10,20)
+# Example - 11
+# list1 = [100,200,300,400,500]
+# print(list1[::2])
+# print(list1[::3])
+# print(list1[::-1])
+# print(list1[::-2])
+# print(list1[::-3])
 
-"""
-            variable-length                         keyword-length
-    1) *                                        **
-    2) tuple                                    dictionary
-    3) always last                              always last
-        (positional + variable-length)          (positional + keyword length)
-                                                (positional + variable-length + keyword-length)
-"""
-# default parameters
-def addition(num1=200,num2=100):
-    print(num1, num2)
 
-addition()
-addition(2,1)
-addition(num2=1000)
-addition("Hello")
+# Example - 12 (Shallow Copy)
+# list1 = [10,20,30,40,50]
+# list2 = list1
+# list1.append(60)
+# print(list2)
+
+
+# Example - 13 (deep copy)
+# import copy
+# list1 = [10,20,30,40,50]
+# list2 = copy.deepcopy(list1)
+# list1.append(60)
+# print(list2)
+
+
+# Example - 14 (shallow copy)
+# list1 = [10,20,30]
+# list2 = list1
+# print(list1 == list2)
+# print(list1 is list2)
+
+
+# Example - 15 (deep copy)
+# import copy
+# list1 = [10,20,30]
+# list2 = copy.deepcopy(list1)
+# print(list1 == list2)
+# print(list1 is list2)
+
+
+# list1 = [10,20,30]
+# list2 = [40,50,60]
+# list3 = [*list1,*list2]
+# print(list3)
+
+
+# Example - 16
+# list1 = [10,20,30,40,50]
+# for element in list1:
+#     print(element)
+
+
+# Example - 17
+# list1 = [[10,20,30],
+#          [40,50,60],
+#          [70,80,90]]
+# for inner in list1:
+#     for element in inner:
+#         print(element)
+
+
+# Example - 18
+# list1 = [10,20,30]
+# list2 = list1 * 2
+# print(list2)
+
+
+# Example - 19
+list1 = [10,20,30]
+list2 = [40,50,60]
+list3 = [e1+e2 for e1,e2 in zip(list1,list2)]
+print(list3)
