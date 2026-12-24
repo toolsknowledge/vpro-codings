@@ -1,145 +1,158 @@
-# list
-# collection of "hetrogeneous" elements called as "list"
-# [] / list() constructor
-# mutable
-# supports both "positive" & "negative" indexes
-# Example - 21
-# list1 = [10,20,30,40,50]
-# print( list1[0] )
-# print( list1[-1] )
-# print( list1[::2] )
-# print( list1[::3] )
-# print( list1[::-1] )
-# print( list1[::-2] )
-# print( list1[::-3] )
-# print( list1[0:2] )
-# print( list1[3:] )
-# print( list1[-3:] )
-
-# Example - 22
-# list2 = [1,10,100,1000,10000]
-# list2[0] = 2
-# print(list2)            # [2, 10, 100, 1000, 10000]
-
-
-# Example - 23
-# list3 = [10,50,20,40,30]
-# print( max(list3) )
-# print( min(list3) )
-# print( len(list3) )
-# print( sum(list3) )
-# print( sum(list3) / len(list3) )
-# x = sorted(list3)   # sorted() function called as "immutable" function
-# print(x)            # [10, 20, 30, 40, 50]
-# print(list3)        # [10, 50, 20, 40, 30]
-
-
-# Example - 24
-# list4 = [1,5,2,4,3]
-# list4.sort()            # sort() function is the mutable function
-# print(list4)            # [1, 2, 3, 4, 5]
-
 """
-    differences between sorted() and sort()
-        sorted()                    sort()
-    1) immutable                   mutable
-    2) global                      related to lists
+    functions
+    *********
+        business logic
+            (or)
+        set of "statements" called as "function"
+
+        "reuse" the business logic
+
+        1) function definition
+                "def" is the keyword, used to define the functions
+                "pass" is the keyword, used to define the empty function
+        2) function calling
 """
 
+# Examle - 1
+# def greet():
+#     print("welcome to greet function !!!")
+
+# greet()
+# greet()
+# greet()
+# greet()
+# greet()
+
+
+# Example - 2
+# def addition():
+#     num1 = 200
+#     num2 = 100
+#     res = num1 + num2
+#     print(f"Addition : {res}")
+    
+# addition()
+
+# Subtraction
+# Multiplication
+# Division
+# Square of a num
+# Cube of a num
+# power of a number
+
+# Example - 3
+# def addition(num1,num2):
+#     res = num1 + num2
+#     print(f"Addition : {res}")
+
+# addition(200,100)
+
+# Example - 4
+# def addition():
+#     num1 = 200
+#     num2 = 100
+#     res = num1 + num2
+#     return res
+
+# x = addition()
+# print(f"Addition : {x}")
+
+
+# Example - 5
+# def addition(num1,num2):
+#     res = num1 + num2
+#     return res
+
+# x = addition(200,100)
+# print(f"Addition : {x}")
+
+# no parameters - no return type
+# no parameters - with return type
+# with parameters - no return type
+# with parameters - with return type
+# Example - 6
+# def login(username,password):
+#     if username == "vpro" and password == "vpro@123":
+#         return "Login Success !!!"
+#     else:
+#         return "Login Fail"
+
+# res = login("vpro","vpro@123")
+# print(res)
+
+# even / odd number
+# prime number / not
+
+# variable - length parameters/arguments
+# *
 # tuple
-# collection of "hetrogeneous" elements called as "tuple"
-# () / tuple() constructor
-# immutable
-# supports both "positive" & "negative" indexes
+# only one 
+# last
 
-# Example - 25
-# t1 = (10,20,30,40,50)
-# print(t1[0])
-# Repeat all operation like Example-21
+# def test(*param1):
+#     print( sum(param1) )
 
-# Example - 26
-# t2 = (10,20,30,40,50)
-# t2[0] = 100         # TypeError
+# test(10,20,30,40,50)
+# max()
+# min()
+# len()
+# average
 
 
-# Example - 27
-# t3 = (10,50,20,40,30)
-# max(), min(), len(), sum(), avg, sorted()
+# def test(*param1,*param2):
+# SyntaxError
 
-# Example - 28
-# import sys
-# list1 = [10,20,30,40,50]
-# tuple1 = (10,20,30,40,50)
-# print(sys.getsizeof(list1))     # 104
-# print(sys.getsizeof(tuple1))    # 80
+# def test(*param1,param2):
+#     pass
 
+# test(10,20)     # TypeError:
+    
+# param1 & param2 - normal / positional parameters
+# param3 - variable-length parameter / tuple parameter
+# def test(param1, param2, *param3):
+#     print( param1, param2, param3 )
+
+# test(10,20,30,40,50)
+
+
+# def test(**param1):
+#     print(param1)
+
+# test(name="std1",age=20,marks=90)
+
+
+# def test(**param1, **param2):
+#     pass
+# # SyntaxError
+
+
+# def test(**param1,param2,param3):
+#     pass
+
+# param1,param2 - normal/positional
+# param3 - tuple(variable-length)
+# param4 - dict(keyword-length parameter)
+# def test(param1,param2,*param3,**param4):
+#     print(param1, param2, param3, param4)
+
+# test(10,20,30,40,50,name="std1",age=20,marks=90)
+# test()
+# test(10)
+# test(10,20)
 
 """
-    differences between list & tuple
-
-        list                            tuple
-    collection of hetrogeneous          ""
-    elements
-
-    [] / list() constructor             () / tuple() constructor
-
-    mutable                             immutable
-
-    supports both positive/             ""
-    negative indexes
-
-    ocupies more memory compared        ocupies less memory compared to lists
-    to tuple
+            variable-length                         keyword-length
+    1) *                                        **
+    2) tuple                                    dictionary
+    3) always last                              always last
+        (positional + variable-length)          (positional + keyword length)
+                                                (positional + variable-length + keyword-length)
 """
+# default parameters
+def addition(num1=200,num2=100):
+    print(num1, num2)
 
-"""
-    dictionaries
-    ************
-        representing data in the form of a key & value pairs
-        {} / dict() constructor
-        keys are immutable
-        values are mutable
-"""
-# Example - 29
-# d1 = {
-#     "frontend" : "ReactJS",
-#     "backend" : "FastAPI",
-#     "database" : "MongoDB"
-# }
-# print( d1.keys() )
-# print( d1.values() )
-# print( d1.items() )
-# print( d1["frontend"] )
-# FastAPI
-# MongoDB
-
-
-# Set
-# Set never allows duplicates
-# Set never allows indexes
-# {} / set() constructor
-# unordered
-# Example - 30
-s1 = {1,1,2,3}
-print(s1)
-
-s2 = {1,True,1.0}
-print(s2)
-
-s3 = {"VPro","VPro","vpro"}
-print(s3)
-
-s4 = {}
-print(type(s4))     # <class 'dict'>
-
-s5 = set()
-print(type(s5))     # <class 'set'>
-
-
-# Example - 31
-# None
-# Empty / Blank Value
-emp = None
-print(emp)
-
-
+addition()
+addition(2,1)
+addition(num2=1000)
+addition("Hello")
