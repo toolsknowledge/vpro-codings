@@ -1,0 +1,43 @@
+Logistic Regression
+*******************
+    Logistic Regression is Classification Algorithm
+    Ex.
+            1 / 0
+            True / False
+            yes / no
+            ---
+            ---
+            ---
+    Logistic Regression will work on "Sigmoid" Formula
+
+1) DataSet - collection of data
+                Ex.
+                    Student Marks Table
+
+2) Data - Information used by ML
+                Ex.
+                     Student Marks Table
+                     Attendance
+                     Sports
+3) Feature
+4) Label
+5) Target
+6) Sample Ex.100 Records -- 10% Records (Sample)
+7) Training
+8) Model (python file) 
+9) Algorithm (Mathematical Formula) (y = mx + c) Ex. LinearRegression
+10) Inference
+11) Data Cleaning
+12) Data Preprocessing
+13) Data Transormation
+14) Training Data
+15) Testing Data
+16) Validation Data
+17) Fit
+18) Overfitting
+19) Underfitting
+20) Loss
+21) Sigmoid
+22) Slope
+23) Intercept
+24) Gradient Decent
