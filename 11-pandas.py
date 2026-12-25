@@ -1,14 +1,40 @@
 """
-    pandas
-    ******
-        pandas is the predefined library
-        pandas, used to deal the tabular data (rows & cols)
-        by using pandas we are able to handle Excel/CSV(Comma Separated Value)/text/pdf/json/....
+    pandas is the python library
+    pandas, able to read the data from Excel / CSV / JSON / .....
+    pandas able to handle tabular data (Ex. Rows & Columns)
+    
+    Step 1.
+        create virtual environment
+        > python -m venv venv
+            (or)
+        > python3 -m venv venv
+            (or)
+        > py -m venv venv
 
-        requirements.txt
-            pandas
+        Note : venv folder will create automatically in current path
 
-        pip install -r requirements.txt        
+    Step 2.
+        create requirements.txt file
+
+    Step 3.
+        activate virtaul environment
+
+        windows
+        *******
+            > venv\Scripts\activate
+        
+        mac
+        ***
+            > source venv/bin/activate 
+
+    Step 4.
+        download the libraries
+            > pip install -r requirements.txt
+                    (or)
+            > python -m pip install -r requirements.txt  
+                    (or)
+            > py -m pip install -r requirements.txt
+
 """
 
 # Example-1
