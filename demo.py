@@ -1,32 +1,104 @@
-# x = lambda num1:num1*num1
-# res = x(2)
+"""
+    pandas
+    ******
+        pandas is the predefined library
+        pandas library able to deal tabular data
+        Ex.
+                rows & columns
+        pandas library able to handle 
+                Excel Sheets
+                CSV Files
+                JSON Files
+                --
+                --
+                --
+    step 1.
+        > python -m venv venv
+                (or)
+        > python3 -m venv venv
+                (or)
+        > py -m venv venv
+
+
+    Step 2.
+        create requirements.txt
+
+    Step 3.
+        source venv/bin/activate (mac book)
+        venv\Scripts\activate (windows)
+
+    Step 4.
+        pip install -r requirements.txt
+                (or)
+        pip3 install -r requirements.txt
+                (or)
+        python -m pip install -r requirements.txt
+                (or)
+        py -m pip install -r requirements.txt
+"""
+# Example - 1
+# import pandas as pd
+# print(pd.__version__)
+
+
+# Example - 2
+# import pandas as pd
+# data = [10,20,30,40,50]
+
+# res = pd.Series(data)
 # print(res)
 
-# cube of a num
+# res1 = pd.Series(data,index=["a","b","c","d","e"])
+# print(res1)
 
-# add = lambda num1,num2: num1 + num2
-# res = add(200,100)
+# res2 = pd.Series(data,index=["emp1","emp2","emp3","emp4","emp5"])
+# print(res2)
+
+# res3 = pd.Series(data)
+# res3 = res3.to_string(index=False)
+# print(res3)
+
+
+# Example - 3
+# import pandas as pd
+# data = {
+#     "name" : ["Std1","Std2","Std3","Std4","Std5"],
+#     "marks" : [60,70,80,90,100],
+#     "dept" : ["CSE","IT","CSIT","ECE","EEE"]
+# }
+# res = pd.DataFrame(data)
 # print(res)
 
-# add - 3 numbers
-# sub - 2 numbers
-# mul - 2 numbers
-# div - 2 numbers
+# Example - 5
+# import pandas as pd
+# data = pd.read_csv("students.csv")
 
+# print(data)
+# print(data.shape)
+# print(data.columns)
+# print(data.dtypes)
 
-# max = lambda a,b: a if a>b else b
-# res = max(200,100)
-# print(res)
+# print( data.head() )
+# print( data.head(3) )
 
+# print( data.tail() )
+# print( data.tail(2) )
 
-# large (among 3)
-# even / odd number
+# grade = ["A Grade","B Grade","C Grade","D Grade","E Grade"]
+# data["grade"] = grade
+# data.to_csv("latest.csv")
 
-def test(num1,num2):
-    return num1+num2, num1-num2, num1*num2, num1/num2
+# print( data.drop("dept",axis=1) )
 
-t1 = test(200,100)
-add,sub,mul,div = t1
-print(add,sub,mul,div)
+# print(data["marks"].max())
+# min()
+# sum()
+# mean()
 
+# print( data.sort_values("marks") )
+# print( data.sort_values("marks",ascending=False))
+
+# # print( data["name"] )
+# # print( data.name )
+# print( data[["name","dept"]] )
 
