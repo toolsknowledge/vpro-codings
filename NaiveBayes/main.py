@@ -99,11 +99,18 @@ print("\nModel Training Completed!")
 # STEP 6: Prepare New Test Data
 # --------------------------------------------------
 
+# new_data = pd.DataFrame({
+#     "Outlook": ["Sunny"],
+#     "Temperature": ["Cool"],
+#     "Humidity": ["High"],
+#     "Wind": ["Strong"]
+# })
+
 new_data = pd.DataFrame({
-    "Outlook": ["Sunny"],
+    "Outlook": ["Overcast"],
     "Temperature": ["Cool"],
-    "Humidity": ["High"],
-    "Wind": ["Strong"]
+    "Humidity": ["Normal"],
+    "Wind": ["Weak"]
 })
 
 # Convert test data using the same encoder
