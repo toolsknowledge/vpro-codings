@@ -100,7 +100,7 @@
 #         print(key,value,sep="---->")
 
 
-# Example - 8
+# Example - 8 (dict comprehension)
 # d1 = {x: x*x for x in range(1,6)}
 # print(d1)
 
